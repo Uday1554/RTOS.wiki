@@ -1,2 +1,2 @@
 Welcome to the RTOS wiki!
-git clone https://github.com/username/repository-name.git
+
